@@ -1,6 +1,6 @@
 # AI Job Application Assistant
 
-Team project (5 members), IIM Visakhapatnam. A human-in-the-loop agent that shortlists jobs, tailors resume content, drafts follow-ups and tracks applications. **Test mode only: all data is synthetic and email goes to a test inbox.**
+Team project, IIM Visakhapatnam. A human-in-the-loop agent that shortlists jobs, tailors resume content, drafts follow-ups and tracks applications. **Test mode only: all data is synthetic and email goes to a test inbox.**
 
 **Interactive demo** (sample data, simulated backend, no AI calls): https://claude.ai/artifact/PhfZpHt8ZrbsrG11fFyyGw
 
