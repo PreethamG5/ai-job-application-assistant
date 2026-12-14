@@ -1,0 +1,13 @@
+Run_ID,Job_ID,Company_Name,Job_Title,Resume_ID,Fit_Score,Status,Decision_Reason,Approver,Sent_Date,Message_ID,Follow_Up_Count,Last_Follow_Up_Date,Review_Minutes,Notes
+RUN-0001,JOB3277,Airbyte,Data Analyst,R01,100,Sent,Reviewer approved after checking 4 bullets,Reviewer A,2026-11-23,MSG-1001,0,,7.5,No reply yet; follow-up due (8+ days)
+RUN-0002,JOB3281,Microsoft,Product Analyst,R02,87.5,Sent,Approved with one bullet edited,Reviewer A,2026-11-26,MSG-1002,1,2026-12-01,6,One follow-up sent 2 days ago; next not due
+RUN-0003,JOB3283,Flipkart,Supply Chain Analyst,R04,90,Sent,Approved,Reviewer A,2026-11-25,MSG-1003,2,2026-11-30,4.5,Follow-up cap (2) reached; no more follow-ups
+RUN-0004,JOB3127,JPMorgan Chase,Financial Analyst,R03,65.8,Sent,Approved,Reviewer A,2026-12-02,MSG-1004,0,,8,Sent 3 days ago; not due
+RUN-0005,JOB3055,Accenture,Business Analyst,R11,77.5,Replied,Approved,Reviewer A,2026-11-21,MSG-1005,1,2026-11-28,5,Interview invite received (simulated reply)
+RUN-0006,JOB3037,Deloitte,Consulting Analyst,R09,75,Rejected by employer,Approved,Reviewer A,2026-11-15,MSG-1006,1,2026-11-25,5.5,Rejection received (simulated reply)
+RUN-0007,JOB3154,Stripe,Risk Analyst,R03,47.9,Rejected by user,Salary band below the candidate's target,Reviewer A,,,0,,3,No email sent
+RUN-0008,JOB3038,Amazon,Operations Analyst,R08,58.3,Blocked,"Claim check blocked a bullet claiming SAP S/4HANA, which is not in the resume",Reviewer A,,,0,,0,Reviewer was not asked to approve; row marked Blocked
+RUN-0009,JOB3064,Vercel,Customer Success Associate,R06,83.3,Sent,Approved,Reviewer A,2026-11-15,MSG-1009,1,2026-11-25,6.5,No reply after 20 days; one follow-up sent 11 days ago
+RUN-0010,JOB3030,Infosys,Software Engineer,R05,68.3,Sent,Approved,Reviewer A,2026-11-29,MSG-1010,0,,4,Sent 6 days ago; not due
+RUN-0011,JOB3268,Brave,Data Analyst,R01,91.7,Rejected by user,Company not on the candidate target list,Reviewer A,,,0,,2,No email sent
+RUN-0012,JOB3120,HDFC Bank,Financial Analyst,R03,81.7,Sent,Approved,Reviewer A,2026-11-21,MSG-1012,2,2026-11-28,5,Follow-up cap (2) reached; no reply
